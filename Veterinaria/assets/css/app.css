@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --fuentePrincipal: "Open Sans", sans-serif;
+    --fuenteTitulos:  "Roboto", sans-serif;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+html {
+    box-sizing: border-box;
+    font-size: 62.5%; /* 10px */
+}
+
+body {
+    font-family: var(--fuentePrincipal);
+    font-size: 1.8rem; /* 18px */
+}
+
+img {
+    max-width: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--fuenteTitulos);
+    margin: 0;
+    margin-top: .2rem;
+    margin-bottom: .5rem;;
+}
+
+p {
+    margin: 0;
+    margin-bottom: .5rem;
+}
+
+
+.contenedor {
+    width: 90%;
+    max-width: 120rem; /* 1200px */
+    margin: 0 auto;
+}
+
+.layout {
+    height: 100dvh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+/* FORMATO PARA LOS SERVICIOS */
+/* DISTRIBUIR ELEMENTOS MEDIANTE FLEX O MEDIANTE GRID */
+@media(min-width: 768px) {
+    .servicios_contenido {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 2rem;
+    }
+}
+
+.servicio img {
+    border-radius: 1rem;
+    border: .3rem solid white;
+    box-shadow: 0 0 .4rem 0 #3f3e3e;
+}
